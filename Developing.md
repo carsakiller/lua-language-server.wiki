@@ -1,12 +1,12 @@
 # Developing
 Hello! Thank you for taking an interest in helping improve the language server.
 
-You can explore the [file structure page](https://github.com/sumneko/lua-language-server/wiki/File-Structure) for info on what files are doing what.
+You can explore the [file structure page](https://github.com/carsakiller/lua-language-server/wiki/File-Structure) for info on what files are doing what.
 
 <br>
 
 ## Enable Developer Mode
-In Visual Studio Code, add `--develop=true` to [`Lua.misc.parameters`](https://github.com/sumneko/lua-language-server/wiki/Settings#miscparameters).
+In Visual Studio Code, add `--develop=true` to [`Lua.misc.parameters`](https://github.com/carsakiller/lua-language-server/wiki/Settings#miscparameters).
 
 In other clients, use `--develop=true` as a flag from the command line.
 
@@ -14,7 +14,7 @@ In other clients, use `--develop=true` as a flag from the command line.
 Debugging can be performed in a few ways. You can [do a quick `print()`](#quick-print), [write to the log file](#append-to-log-file), or [attach a debugger](#attach-debugger) to get all the info you need.
 
 ### Quick Print
-You can quickly `print()` to the `OUTPUT` panel (<kbd>Ctrl + Shift + U</kbd>) in Visual Studio Code. Below is an example of how a [plugin](https://github.com/sumneko/lua-language-server/wiki/Plugins) can be debugged.
+You can quickly `print()` to the `OUTPUT` panel (<kbd>Ctrl + Shift + U</kbd>) in Visual Studio Code. Below is an example of how a [plugin](https://github.com/carsakiller/lua-language-server/wiki/Plugins) can be debugged.
 
 <!-- outputPanel.png -->
 
@@ -28,7 +28,7 @@ end
 ```
 
 ### Append to Log File
-You can add an entry to the [log file](https://github.com/sumneko/lua-language-server/wiki/FAQ#where-can-i-find-the-log-file). Below is an example of how a [plugin](https://github.com/sumneko/lua-language-server/wiki/Plugins) can be debugged.
+You can add an entry to the [log file](https://github.com/carsakiller/lua-language-server/wiki/FAQ#where-can-i-find-the-log-file). Below is an example of how a [plugin](https://github.com/carsakiller/lua-language-server/wiki/Plugins) can be debugged.
 
 ```lua
 local util   = require 'utility'
@@ -80,7 +80,7 @@ The server creates a `<fallback>` scope by default. If you start the server whil
 
 Should the server be started in "workspace mode", each workspace will be given its own scope.
 
-Linking to other files/directories outside the scope of your workspace(s) is also possible. Built-in Lua libraries are linked using the API definition files from `meta/` that correspond to the [`runtime.version`](https://github.com/sumneko/lua-language-server/wiki/Settings#runtimeversion) you have selected. You can also specify additional files to include using [`workspace.library`](https://github.com/sumneko/lua-language-server/wiki/Settings#workspacelibrary).
+Linking to other files/directories outside the scope of your workspace(s) is also possible. Built-in Lua libraries are linked using the API definition files from `meta/` that correspond to the [`runtime.version`](https://github.com/carsakiller/lua-language-server/wiki/Settings#runtimeversion) you have selected. You can also specify additional files to include using [`workspace.library`](https://github.com/carsakiller/lua-language-server/wiki/Settings#workspacelibrary).
 
 When a Lua file opened/created, the server will check all workspace scopes:
 

@@ -13,7 +13,7 @@ The annotations are also described in `script.lua` which can be found in multipl
 
 
 ## Documenting Types
-Properly documenting types with the language server is very important and where a lot of the features and advantages are. Below is a list of all recognized Lua types (regardless of [version in use](https://github.com/sumneko/lua-language-server/wiki/Settings#runtimeversion)):
+Properly documenting types with the language server is very important and where a lot of the features and advantages are. Below is a list of all recognized Lua types (regardless of [version in use](https://github.com/carsakiller/lua-language-server/wiki/Settings#runtimeversion)):
 
 - `nil`
 - `any`
@@ -27,7 +27,7 @@ Properly documenting types with the language server is very important and where 
 - `userdata`
 - `lightuserdata`
 
-You can also simulate [classes](https://github.com/sumneko/lua-language-server/wiki/Annotations#class) and [fields](https://github.com/sumneko/lua-language-server/wiki/Annotations#field) and even [create your own types](https://github.com/sumneko/lua-language-server/wiki/Annotations#alias).
+You can also simulate [classes](https://github.com/carsakiller/lua-language-server/wiki/Annotations#class) and [fields](https://github.com/carsakiller/lua-language-server/wiki/Annotations#field) and even [create your own types](https://github.com/carsakiller/lua-language-server/wiki/Annotations#alias).
 
 Below is a list of how you can document more advanced types:
 
@@ -61,7 +61,7 @@ Below is a list of all annotations recognized by the language server:
 
 
 ### `@alias`
-An alias can be useful when re-using a type. It can also be used to provide an enum. If you are looking for an enum and already have the values defined in a Lua table, take a look at [`@enum`](https://github.com/sumneko/lua-language-server/wiki/Annotations#enum).
+An alias can be useful when re-using a type. It can also be used to provide an enum. If you are looking for an enum and already have the values defined in a Lua table, take a look at [`@enum`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#enum).
 
 **Syntax**
 `---@alias <name> <type>`
@@ -145,7 +145,7 @@ doSomething(x --[[@as string]])
 <br>
 
 ### `@async`
-Mark a function as being asynchronous. When [`hint.await`](https://github.com/sumneko/lua-language-server/wiki/Settings#hintawait) is `true`, functions marked with `@async` will have an `await` hint displayed next to them. Used by diagnostics from the [`await` group](https://github.com/sumneko/lua-language-server/wiki/Diagnostics#await).
+Mark a function as being asynchronous. When [`hint.await`](https://github.com/carsakiller/lua-language-server/wiki/Settings#hintawait) is `true`, functions marked with `@async` will have an `await` hint displayed next to them. Used by diagnostics from the [`await` group](https://github.com/carsakiller/lua-language-server/wiki/Diagnostics#await).
 
 **Syntax**
 `---@async`
@@ -241,7 +241,7 @@ print(x) --> x:string?
 <br>
 
 ### `@class`
-Define a class. Can be used with [`@field`](https://github.com/sumneko/lua-language-server/wiki/Annotations#field) to define a table structure. Once a class is defined, it can be used as a type for [parameters](https://github.com/sumneko/lua-language-server/wiki/Annotations#param), [returns](https://github.com/sumneko/lua-language-server/wiki/Annotations#return), and more.
+Define a class. Can be used with [`@field`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#field) to define a table structure. Once a class is defined, it can be used as a type for [parameters](https://github.com/carsakiller/lua-language-server/wiki/Annotations#param), [returns](https://github.com/carsakiller/lua-language-server/wiki/Annotations#return), and more.
 
 **Syntax**
 `---@class <name>`
@@ -260,7 +260,7 @@ local Car = {}
 <br>
 
 ### `@deprecated`
-Mark a function as deprecated. This will trigger the [`deprecated` diagnostic](https://github.com/sumneko/lua-language-server/wiki/Diagnostics#deprecated), displaying it as ~~struck through~~.
+Mark a function as deprecated. This will trigger the [`deprecated` diagnostic](https://github.com/carsakiller/lua-language-server/wiki/Diagnostics#deprecated), displaying it as ~~struck through~~.
 
 **Syntax**
 `---@deprecated`
@@ -279,10 +279,10 @@ function outdated() end
 <br>
 
 ### `@diagnostic`
-Toggle [diagnostics](https://github.com/sumneko/lua-language-server/wiki/Diagnostics) for the next line, current line, or whole file.
+Toggle [diagnostics](https://github.com/carsakiller/lua-language-server/wiki/Diagnostics) for the next line, current line, or whole file.
 
 **Syntax**
-<code>---@diagnostic &lt;state&gt;:&lt;<a href="https://github.com/sumneko/lua-language-server/wiki/Diagnostics">diagnostic</a>&gt;</code>
+<code>---@diagnostic &lt;state&gt;:&lt;<a href="https://github.com/carsakiller/lua-language-server/wiki/Diagnostics">diagnostic</a>&gt;</code>
 
 `state` options:
 - `disable-next-line` (Disable diagnostic on the following line)
@@ -313,7 +313,7 @@ Toggle [diagnostics](https://github.com/sumneko/lua-language-server/wiki/Diagnos
 <br>
 
 ### `@enum`
-Mark a Lua table as an enum, giving it similar functionality to [`@alias`](https://github.com/sumneko/lua-language-server/wiki/Annotations#alias).
+Mark a Lua table as an enum, giving it similar functionality to [`@alias`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#alias).
 
 [View Original Request](https://github.com/sumneko/lua-language-server/issues/1255)
 
@@ -346,7 +346,7 @@ local function setColor(color) end
 <br>
 
 ### `@field`
-Define a field within a table. Should be immediately following a [`@class`](https://github.com/sumneko/lua-language-server/wiki/Annotations#class).
+Define a field within a table. Should be immediately following a [`@class`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#class).
 
 **Syntax**
 `---@field <name> <type> [description]`
@@ -469,7 +469,7 @@ dict["correct"] = true
 <br>
 
 ### `@meta`
-Marks a file as "meta", meaning it is used for definitions and not for its functional Lua code. Used internally by the language server for defining the built-in Lua libraries. If you are [writing your own library definition files](https://github.com/sumneko/lua-language-server/wiki/Libraries#custom), you will probably want to include this annotation in them. Files with the `@meta` tag in them behave a little different:
+Marks a file as "meta", meaning it is used for definitions and not for its functional Lua code. Used internally by the language server for defining the built-in Lua libraries. If you are [writing your own library definition files](https://github.com/carsakiller/lua-language-server/wiki/Libraries#custom), you will probably want to include this annotation in them. Files with the `@meta` tag in them behave a little different:
 
 - Completion will not display context in a meta file
 - Hovering a `require` of a meta file will show `[meta]` instead of its absolute path
@@ -592,7 +592,7 @@ local pB = -pA
 <br>
 
 ### `@overload`
-Define an additional signature for a function. This does not allow descriptions to be provided for the new signature being defined - if you want descriptions, you are better off writing out an entire `function` with the same name but different [`@param`](https://github.com/sumneko/lua-language-server/wiki/Annotations#param) and [`@return`](https://github.com/sumneko/lua-language-server/wiki/Annotations#return) annotations.
+Define an additional signature for a function. This does not allow descriptions to be provided for the new signature being defined - if you want descriptions, you are better off writing out an entire `function` with the same name but different [`@param`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#param) and [`@return`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#return) annotations.
 
 **Syntax**
 `---@overload fun([param: type[, param: type...]]): [return_value[, return_value]]`
@@ -614,7 +614,7 @@ local function removeObject(objectID, whenOutOfView) end
 <br>
 
 ### `@param`
-Define a parameter for a function. This tells the language server what types are expected and can help enforce types and provide completion. Putting a question mark (`?`) after the parameter name will mark it as optional, meaning `nil` is an accepted type. The `type` provided can be an [`@alias`](https://github.com/sumneko/lua-language-server/wiki/Annotations#alias), [`@enum`](https://github.com/sumneko/lua-language-server/wiki/Annotations#enum), or [`@class`](https://github.com/sumneko/lua-language-server/wiki/Annotations#class) as well.
+Define a parameter for a function. This tells the language server what types are expected and can help enforce types and provide completion. Putting a question mark (`?`) after the parameter name will mark it as optional, meaning `nil` is an accepted type. The `type` provided can be an [`@alias`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#alias), [`@enum`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#enum), or [`@class`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#class) as well.
 
 **Syntax**
 `---@param <name[?]> <type[|type...]> [description]`
@@ -679,7 +679,7 @@ local function setObjectType(objectID, type) end
 local boxObject = setObjectType(1, "Box")
 ```
 
-See [`@generic`](https://github.com/sumneko/lua-language-server/wiki/Annotations#generic) for more info.
+See [`@generic`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#generic) for more info.
 
 </details>
 
@@ -804,7 +804,7 @@ local function fromLocalFile() end
 <br>
 
 ### `@type`
-Mark a variable as being of a certain type. Union types are separated with a pipe character `|`. The `type` provided can be an [`@alias`](https://github.com/sumneko/lua-language-server/wiki/Annotations#alias), [`@enum`](https://github.com/sumneko/lua-language-server/wiki/Annotations#enum), or [`@class`](https://github.com/sumneko/lua-language-server/wiki/Annotations#class) as well.
+Mark a variable as being of a certain type. Union types are separated with a pipe character `|`. The `type` provided can be an [`@alias`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#alias), [`@enum`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#enum), or [`@class`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#class) as well.
 
 **Syntax**
 `---@type <type>`
@@ -908,7 +908,7 @@ local x
 	<br>
 </blockquote>
 
-Mark a `function` as having variable arguments. For variable returns, see [`@return`](https://github.com/sumneko/lua-language-server/wiki/Annotations#return).
+Mark a `function` as having variable arguments. For variable returns, see [`@return`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#return).
 
 **Syntax**
 `---@vararg <type>`
@@ -927,7 +927,7 @@ function concat(...) end
 <br>
 
 ### `@version`
-Mark the required Lua version for a `function` or [`@class`](https://github.com/sumneko/lua-language-server/wiki/Annotations#class).
+Mark the required Lua version for a `function` or [`@class`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#class).
 
 
 **Syntax**
@@ -959,7 +959,7 @@ function hello() end
 ---@class Entry
 ```
 
-See [`@class`](https://github.com/sumneko/lua-language-server/wiki/Annotations#class) for more info
+See [`@class`](https://github.com/carsakiller/lua-language-server/wiki/Annotations#class) for more info
 
 </details>
 

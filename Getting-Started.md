@@ -1,7 +1,7 @@
 # Getting Started
 This page goes over getting set up in the various environments that the Lua language server can be used in.
 
-You'll probably want to get familiar with the [annotations](https://github.com/sumneko/lua-language-server/wiki/Annotations).
+You'll probably want to get familiar with the [annotations](https://github.com/carsakiller/lua-language-server/wiki/Annotations).
 
 
 ## Visual Studio Code
@@ -11,7 +11,7 @@ Using the language server through the VS Code extension is a super easy and conv
 The Visual Studio Code extension can be installed from the [marketplace](https://marketplace.visualstudio.com/items?itemName=sumneko.lua) or found in VS Code under `sumneko.lua`.
 
 ### Configuration
-Configuration of the extension can be done from your VS Code settings (<kbd>Ctrl + ,</kbd>). Enter `@ext:sumneko.lua` in the search bar at the top and you will be presented with [all of the settings](https://github.com/sumneko/lua-language-server/wiki/Settings) for the extension.
+Configuration of the extension can be done from your VS Code settings (<kbd>Ctrl + ,</kbd>). Enter `@ext:sumneko.lua` in the search bar at the top and you will be presented with [all of the settings](https://github.com/carsakiller/lua-language-server/wiki/Settings) for the extension.
 
 
 ## Command Line
@@ -139,7 +139,7 @@ Get the version of the Lua language server. This will print it to the command li
 ##### --check
 **Type:** `boolean`
 
-Perform a "[diagnosis report](https://github.com/sumneko/lua-language-server/wiki/Diagnosis-Report)" where the results of the diagnosis are written to a file.
+Perform a "[diagnosis report](https://github.com/carsakiller/lua-language-server/wiki/Diagnosis-Report)" where the results of the diagnosis are written to a file.
 
 ##### --checklevel
 **Type:** `string`
@@ -160,7 +160,7 @@ The server loads its settings from one of the following sources, in order:
 2. A `.luarc.json` file in the workspace
 3. The configuration file sent from the LSP client (like from VS Code)
 
-For more details, go to the [configuration file page](https://github.com/sumneko/lua-language-server/wiki/Configuration-File).
+For more details, go to the [configuration file page](https://github.com/carsakiller/lua-language-server/wiki/Configuration-File).
 
 <br>
 

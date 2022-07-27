@@ -13,7 +13,7 @@ So far, the below languages are available:
 | [zh-cn](https://github.com/sumneko/lua-language-server/tree/master/locale/zh-cn) | Chinese - People's Republic of China |
 | [zh-tw](https://github.com/sumneko/lua-language-server/tree/master/locale/zh-tw) |           Chinese - Taiwan           |
 
-These languages can be selected manually by using the [`--locale`](https://github.com/sumneko/lua-language-server/wiki/Getting-Started#locale) flag. It can be entered on the [command line](https://github.com/sumneko/lua-language-server/wiki/Getting-Started#command-line) or entered into [`misc.parameters`](https://github.com/sumneko/lua-language-server/wiki/Settings#miscparameters) if using Visual Studio Code.
+These languages can be selected manually by using the [`--locale`](https://github.com/carsakiller/lua-language-server/wiki/Getting-Started#locale) flag. It can be entered on the [command line](https://github.com/carsakiller/lua-language-server/wiki/Getting-Started#command-line) or entered into [`misc.parameters`](https://github.com/carsakiller/lua-language-server/wiki/Settings#miscparameters) if using Visual Studio Code.
 
 
 ## Contributing

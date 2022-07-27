@@ -1,8 +1,8 @@
 # The Configuration File
-There are multiple ways to provide a configuration file to customize how the language server operates. A full list of the available configuration settings can be found on the [settings page](https://github.com/sumneko/lua-language-server/wiki/Settings).
+There are multiple ways to provide a configuration file to customize how the language server operates. A full list of the available configuration settings can be found on the [settings page](https://github.com/carsakiller/lua-language-server/wiki/Settings).
 
 ## Visual Studio Code
-In Visual Studio Code, you can use [the settings UI](https://github.com/sumneko/lua-language-server/wiki/Getting-Started#configuration) or write directly to the `settings.json` file. You can also use a [`.luarc.json` file](#luarcjson).
+In Visual Studio Code, you can use [the settings UI](https://github.com/carsakiller/lua-language-server/wiki/Getting-Started#configuration) or write directly to the `settings.json` file. You can also use a [`.luarc.json` file](#luarcjson).
 
 The `settings.json` file can be found in the following OS-dependent locations:
 
@@ -31,7 +31,7 @@ A `.luarc.json` file can be added to your workspace to apply a certain configura
 ## Custom Config File
 If you want to use your own custom configuration file, with whatever name you please, that is also an option - although it must be written in Lua or JSON.
 
-This file can then be loaded by using the [`--configpath` flag](https://github.com/sumneko/lua-language-server/wiki/Getting-Started#-configpath).
+This file can then be loaded by using the [`--configpath` flag](https://github.com/carsakiller/lua-language-server/wiki/Getting-Started#-configpath).
 
 If writing the file in Lua, the configuration file can consist of nested tables;
 

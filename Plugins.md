@@ -7,18 +7,18 @@ This does not provide hinting or reporting of custom syntax errors, however, it 
 ![](https://github.com/sumneko/vscode-lua/raw/master/images/plugin-diff.gif?raw=true)
 
 ## Setup
-1. Add `--develop=true` to [`Lua.misc.parameters`](https://github.com/sumneko/lua-language-server/wiki/Settings#miscparameters)
-   - This allows the plugin to write to [`LOGPATH/diffed.lua`](https://github.com/sumneko/lua-language-server/wiki/FAQ#where-can-i-find-the-log-file)
+1. Add `--develop=true` to [`Lua.misc.parameters`](https://github.com/carsakiller/lua-language-server/wiki/Settings#miscparameters)
+   - This allows the plugin to write to [`LOGPATH/diffed.lua`](https://github.com/carsakiller/lua-language-server/wiki/FAQ#where-can-i-find-the-log-file)
 2. Create `.vscode/lua/plugin.lua` in your workspace (or some other absolute location)
-3. Specify the path of the plugin via the [`Lua.runtime.plugin`](https://github.com/sumneko/lua-language-server/wiki/Settings#plugin) setting
+3. Specify the path of the plugin via the [`Lua.runtime.plugin`](https://github.com/carsakiller/lua-language-server/wiki/Settings#plugin) setting
 
-[Debug the plugin](https://github.com/sumneko/lua-language-server/wiki/Developing#debugging)
+[Debug the plugin](https://github.com/carsakiller/lua-language-server/wiki/Developing#debugging)
 
 ## Functions
 
 
 ### `OnSetText(uri, text)`
-This function provides the uri and text of the file that has been edited and expects a list of differences to be returned. The result will be written to `diffed.lua` in your [log location](https://github.com/sumneko/lua-language-server/wiki/FAQ#where-can-i-find-the-log-file).
+This function provides the uri and text of the file that has been edited and expects a list of differences to be returned. The result will be written to `diffed.lua` in your [log location](https://github.com/carsakiller/lua-language-server/wiki/FAQ#where-can-i-find-the-log-file).
 
 #### Definition
 ```lua

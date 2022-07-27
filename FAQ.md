@@ -2,7 +2,7 @@
 
 ## Where Can I Find the Log File?
 
-For debugging and a more detailed log file, you can add [`--loglevel=trace`](https://github.com/sumneko/lua-language-server/wiki/Getting-Started#loglevel) to [`misc.parameters`](https://github.com/sumneko/lua-language-server/wiki/Settings#miscparameters) or directly to the command line, if using it. If you are filing a bug report, please do so as it provides more info for the development team.
+For debugging and a more detailed log file, you can add [`--loglevel=trace`](https://github.com/carsakiller/lua-language-server/wiki/Getting-Started#loglevel) to [`misc.parameters`](https://github.com/carsakiller/lua-language-server/wiki/Settings#miscparameters) or directly to the command line, if using it. If you are filing a bug report, please do so as it provides more info for the development team.
 
 **VSCode**
 - Windows: `%homepath%\.vscode\extensions\sumneko.lua-X.X.X\server\log\`
@@ -14,7 +14,7 @@ For debugging and a more detailed log file, you can add [`--loglevel=trace`](htt
 - `lua-language-server/log/`
 - `sumneko_lua/log/`
 
-You can also specify a custom location for the logs through the [command line](https://github.com/sumneko/lua-language-server/wiki/Getting-Started#logpath). This can be specified using the [`misc.parameters`](https://github.com/sumneko/lua-language-server/wiki/Settings#miscparameters) setting when using Visual Studio Code.
+You can also specify a custom location for the logs through the [command line](https://github.com/carsakiller/lua-language-server/wiki/Getting-Started#logpath). This can be specified using the [`misc.parameters`](https://github.com/carsakiller/lua-language-server/wiki/Settings#miscparameters) setting when using Visual Studio Code.
 
 
 ## Why is the Server Scanning the Wrong Folder?
@@ -56,13 +56,13 @@ When not using Visual Studio Code, check the `rootUri` field in your configurati
 
 **TL;DR:** Only include necessary libraries and ignore as many files/directories as you can.
 
-The most effective (and obvious) way to improve startup times is to load fewer files. The startup time of the server is proportional to the total size of all Lua files in your workspace. Try excluding unnecessary directories and files using [`workspace.ignoreDir`](https://github.com/sumneko/lua-language-server/wiki/Settings#workspaceignoredir).
+The most effective (and obvious) way to improve startup times is to load fewer files. The startup time of the server is proportional to the total size of all Lua files in your workspace. Try excluding unnecessary directories and files using [`workspace.ignoreDir`](https://github.com/carsakiller/lua-language-server/wiki/Settings#workspaceignoredir).
 
 When using Visual Studio Code, you can easily specify different settings for each project/workspace by adding a `.vscode/settings.json` file. This allows you to include specific libraries per project, removing the need to include libraries globally, which slow down **all** projects, regardless of if they need the library or not.
 
-When not using Visual Studio Code (or even with), you can accomplish the same with a [`.luarc.json` file](https://github.com/sumneko/lua-language-server/wiki/Configuration-File#luarcjson), otherwise, you will have to define libraries globally and this can have a **severe** impact on performance if the library is large.
+When not using Visual Studio Code (or even with), you can accomplish the same with a [`.luarc.json` file](https://github.com/carsakiller/lua-language-server/wiki/Configuration-File#luarcjson), otherwise, you will have to define libraries globally and this can have a **severe** impact on performance if the library is large.
 
-> To get a better understaning of startup times, you may want to view the [performance benchmarking test](https://github.com/sumneko/lua-language-server/wiki/Benchmark).
+> To get a better understaning of startup times, you may want to view the [performance benchmarking test](https://github.com/carsakiller/lua-language-server/wiki/Benchmark).
 
 <br>
 
